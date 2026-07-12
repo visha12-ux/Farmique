@@ -1,2 +1,3 @@
-# Farmique
-An IoT-based air quality monitoring system that measures environmental parameters around plants using sensors for real-time monitoring and analysis.
+# Farmique 
+Farmique 2.4 is a portable smart agriculture system designed to assist farmers in monitoring soil health and detecting plant leaf diseases. The system uses an ESP32 microcontroller to interface with an RS485 NPK sensor, pH sensor, and ESP32-CAM (or smartphone camera) to collect soil and leaf data. A TensorFlow Lite-based AI model detects leaf diseases, while rule-based threshold analysis provides fertilizer recommendations based on soil nutrient levels. A Flutter mobile application communicates with the ESP32 via Wi-Fi or Bluetooth to display real-time soil parameters, disease diagnosis, and fertilizer suggestions. Firebase is used for optional cloud storage of historical data, making the system an affordable and user-friendly solution for precision agriculture.
+
